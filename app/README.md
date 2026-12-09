@@ -59,6 +59,7 @@
 | <img src="./sfexpress.png" width="40"> | 顺丰速运 | `sfexpress.png` |
 | <img src="./heybox.png" width="40"> | 小黑盒 | `heybox.png` |
 | <img src="./youzan.png" width="40"> | 影视飓风 Club（有赞） | `youzan.png` |
+| <img src="./netease.png" width="40"> | 网易云音乐 | `netease.png` |
 
 ---
 
