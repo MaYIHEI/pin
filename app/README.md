@@ -65,6 +65,7 @@
 | <img src="./amap.png" width="40"> | 高德地图 | `amap.png` |
 | <img src="./ikang.png" width="40"> | 爱康 | `ikang.png` |
 | <img src="./smzdm.png" width="40"> | 什么值得买 | `smzdm.png` |
+| <img src="./pinduoduo.png" width="40"> | 拼多多 | `pinduoduo.png` |
 
 ---
 
